@@ -74,7 +74,7 @@ Generated datasets, local virtual environments, caches, and training output fold
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/DipamMS0801/shelf_starter.git
+git clone https://github.com/TushShinde05/AZ4C.ai-Assessment
 cd shelf_starter
 ```
 
