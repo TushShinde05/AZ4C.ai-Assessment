@@ -75,7 +75,7 @@ Generated datasets, local virtual environments, caches, and training output fold
 
 ```bash
 git clone https://github.com/TushShinde05/AZ4C.ai-Assessment
-cd shelf_starter
+cd AZ4C.ai-Assessment
 ```
 
 ### 2. Create and activate a virtual environment
